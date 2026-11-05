@@ -23,6 +23,8 @@
 
 	(event evNewMessageEvent)
 
+	(macro CONTEXT_MENU_HIDE_GUARD_SCOPE)
+
 	(var battleChatEntity:gfx = "$datahub.getSingleEntity(CC.battleChatAndLog)")
 
 	(var playerId:number = "_messageEntity.battleChatAndLogMessage.playerId")
