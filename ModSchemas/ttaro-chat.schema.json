@@ -25,6 +25,9 @@
           "default": true
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "toggle",
           "key": "chat.disableDragDrop",
@@ -85,6 +88,9 @@
           "optionStyle": "CUSTOM_TEXT"
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "group",
           "key": "cmt4us0gc000sv0rwf97a9tw7",
           "display": "transparent",
@@ -106,6 +112,9 @@
               "max": 20,
               "step": 1,
               "decimals": 0
+            },
+            {
+              "kind": "divider"
             }
           ]
         },
@@ -130,6 +139,9 @@
           "max": 500,
           "step": 1,
           "decimals": 0
+        },
+        {
+          "kind": "divider"
         },
         {
           "kind": "setting",
@@ -187,6 +199,9 @@
                   }
                 ]
               }
+            },
+            {
+              "kind": "divider"
             }
           ]
         },
@@ -217,6 +232,9 @@
               }
             ]
           }
+        },
+        {
+          "kind": "divider"
         },
         {
           "kind": "setting",
@@ -284,6 +302,9 @@
                   }
                 ]
               }
+            },
+            {
+              "kind": "divider"
             }
           ]
         },
@@ -325,11 +346,17 @@
           "default": true
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "toggle",
           "key": "chat.enemy.showAchievements",
           "label": "IDS_TT_ACHIEVEMENT_CHATS",
           "default": true
+        },
+        {
+          "kind": "divider"
         },
         {
           "kind": "setting",
@@ -369,11 +396,17 @@
           "default": true
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "toggle",
           "key": "chat.ally.showAchievements",
           "label": "IDS_TT_ACHIEVEMENT_CHATS",
           "default": true
+        },
+        {
+          "kind": "divider"
         },
         {
           "kind": "setting",
